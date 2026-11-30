@@ -27,6 +27,8 @@ import pbi6 from './assets/images/image projets PBI/image projets PBI/Capture d\
 // import pbi7 from './assets/images/image projets PBI/image projets PBI/c8.png';
 import pbi8 from './assets/images/image projets PBI/image projets PBI/capture 0.png';
 // Ecoservice Project Images
+import altrack1 from './assets/images/alternance-tracker/tableau-de-bord.png';
+import altrack2 from './assets/images/alternance-tracker/formulaire.png';
 import eco1 from './assets/images/images projets Ecoservices/Capture d’écran 2026-03-08 114456.png';
 import eco2 from './assets/images/images projets Ecoservices/Capture d’écran 2026-03-08 114607.png';
 import eco3 from './assets/images/images projets Ecoservices/Capture d’écran 2026-03-08 114651.png';
@@ -375,7 +377,7 @@ const Projects = ({ selectedProject, setSelectedProject, currentImgIndex, setCur
       tag: "Application MEAN",
       description: "Application full stack de suivi de candidatures d'alternance : envois, relances, entretiens et tableau de bord. API Express / Mongoose avec authentification JWT, front Angular (RxJS, signals), tests Jest et Vitest, CI GitHub Actions, déployée sur Render avec MongoDB Atlas.",
       tech: ["Angular", "TypeScript", "Node.js", "Express", "MongoDB"],
-      images: [],
+      images: [altrack1, altrack2],
       link: "https://github.com/franckfone/alternance-tracker",
       demo: "https://alternance-tracker-twe5.onrender.com"
     },
